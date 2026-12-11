@@ -131,8 +131,6 @@ output
 ```
 <img width="500" height="651" alt="image" src="https://github.com/user-attachments/assets/7bcab051-0aba-48b7-9e78-864d0dd4c754" />
 
-Result:
-Thus,a Graph was constructed and implementation of Depth First Search for the same graph was done successfully.
 
 
 <h3>Result:</h3>
