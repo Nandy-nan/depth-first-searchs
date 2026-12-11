@@ -92,7 +92,9 @@ F H <BR>
 
 ```
 program
-```
+
+
+
 from collections import defaultdict
 
 def dfs(graph, start, visited, path):
@@ -122,6 +124,7 @@ print("Sample Output:")
 traversed_path = dfs(graph, start, visited, path)
 print(traversed_path)
 ```
+
 
 ```
 output
